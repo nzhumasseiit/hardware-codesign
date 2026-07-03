@@ -1,0 +1,65 @@
+# HDL simulator output
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+*.wlf
+*.vvp
+*.out
+*.log
+transcript
+work/
+sim/
+waves/
+
+# Verilator and build output
+obj_dir/
+build/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# FPGA and synthesis output
+*.bit
+*.bin
+*.mcs
+*.jou
+*.rpt
+*.dcp
+*.xdc.bak
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+
+# C and C++ helper builds
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.*
+
