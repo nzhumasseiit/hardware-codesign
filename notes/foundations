@@ -1,0 +1,8 @@
+Verilog is used for describing physical hardware, not software. Software is mainly sequential, but for-loops in Verilog can run in parallel. If SWE relies on printed "Hello, World!", Verilog relies on waveforms and their shapes 
+
+There are 3 levels of abstraction: 
+1) Gate-Level - writing basic gates together, as in and u1(out, a, b);. Represents the circuit using discrete logic gates.
+2) Dataflow (register-transfer level) - how data moves and transforms between storages
+3) Behavioural - algorithmic behaviour, no reference to physical hardware
+
+Verilog, its successor SystemVerilog and VHDL. 
