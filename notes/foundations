@@ -5,4 +5,10 @@ There are 3 levels of abstraction:
 2) Dataflow (register-transfer level) - how data moves and transforms between storages
 3) Behavioural - algorithmic behaviour, no reference to physical hardware
 
-Verilog, its successor SystemVerilog and VHDL. 
+Verilog and VHDL are hardware description languages, wheread SysterVerilog is a hardware verification language. 
+
+2 logics define the subject sphere: combinatorial (where output depends on input) and sequential (where order also matters on top of input). 
+
+Learning path is as following: digital design, Verilog, RTL synthesis, Verification, SystemVerilog and UVM. I will sort my studies and notes accordingly. 
+
+
