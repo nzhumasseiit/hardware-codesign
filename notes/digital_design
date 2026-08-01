@@ -1,0 +1,34 @@
+The section will mainly focus on logic gates, flip-flops, FSMs and timing. 
+
+But starting with the very basics: 1 and 0. These aren't just abstract symbols or bits in CS, they also denote high voltage and low voltage, respectively. 
+Note: AC (alternating current) uses waves and continuous values, while DC (Direct Current) uses discrete values of 1 and 0. 
+
+Transistor is a switch in a silicon (roughly speaking). They build gates. And gates build functional blocks of adders, registers and decision circuits. 
+Blocks then form processor, which then runs our code. Note: logic gate is a small circuit
+
+Gates starting with N are reverse. NAND = NOT(AND), NOR = NOT(OR), XNOR = NOT(XOR)
+Gates starting with X are eXclusive, i.e one or the other, but not both
+
+Buffer just outputs input, so it does nothing logically. But its function is physical. It's a signal repeater before long traces.
+Signals get weaker as they distibute to gates or pass through wire, so buffer restores them to clean 1 or 0. 
+
+NOT ¬, AND ∧, OR ∨, XOR ⊕, ect. 
+
+XOR example: Output is HIGH when inputs are different.
+Binary addition: the sum bit of 1+0 or 0+1 is 1, but 1+1 gives 0 (carry the 1). Every CPU adder uses this.
+
+XNOR example: Output is HIGH when inputs are the same.
+Equality check: CPUs compare numbers bit-by-bit with XNOR; all outputs being 1 means the two values are equal (the == operator).
+
+Note: OR is inclusive. It means "this, that, or both." Since both inputs are true, the OR gate outputs 1 when inputs are 1 OR 1. If at least 1 input is 1
+XOR is exclusive. It means "this or that, but not both." Because both inputs are 1 (they are the same), the XOR gate outputs 0. If inputs are different
+
+Current step = state. State (1 or 0) is stored inside memory element called flip-flops. It's a fundamental unit of state in sequential circuit. 
+It updates only on clock edge. 
+An SR flip-flop stores one bit: S sets it to 1, R resets it to 0, and the value remains stored until another control signal changes it. 
+A clock edge is the instant when the clock signal changes level; a rising edge occurs when it switches from LOW to HIGH. 
+On each rising edge, sequential circuits update their state together, which keeps changes synchronized and helps prevent glitches.
+
+Logic (gates, mux) and State (memory, registers) 
+
+  
